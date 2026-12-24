@@ -1,0 +1,43 @@
+{
+  "category": "6b1f88c30fb154155ec40ed6",
+  "principal": "6b1f88c30fb154155ec40ee6",
+  "section": "6b1f88c30fb154155ec40ee8",
+  "teachers": {
+    "math": "6b1f88c30fb154155ec40eda",
+    "sci": "6b1f88c30fb154155ec40edc",
+    "eng": "6b1f88c30fb154155ec40ede",
+    "hin": "6b1f88c30fb154155ec40ee0",
+    "sst": "6b1f88c30fb154155ec40ee2",
+    "comp": "6b1f88c30fb154155ec40ee4"
+  },
+  "courses": {
+    "math": "6b1f88c30fb154155ec40eea",
+    "sci": "6b1f88c30fb154155ec40eef",
+    "eng": "6b1f88c30fb154155ec40ef4",
+    "hin": "6b1f88c30fb154155ec40ef9",
+    "sst": "6b1f88c30fb154155ec40efe",
+    "comp": "6b1f88c30fb154155ec40f03",
+    "ai": "6b1f88c30fb154155ec40f08"
+  },
+  "subjects": {
+    "math": "6b1f88c30fb154155ec40eec",
+    "sci": "6b1f88c30fb154155ec40ef1",
+    "eng": "6b1f88c30fb154155ec40ef6",
+    "hin": "6b1f88c30fb154155ec40efb",
+    "sst": "6b1f88c30fb154155ec40f00",
+    "comp": "6b1f88c30fb154155ec40f05",
+    "ai": "6b1f88c30fb154155ec40f0a"
+  },
+  "extraCourses": {
+    "olympiad": "6b1f88c30fb154155ec40f0d",
+    "coding": "6b1f88c30fb154155ec40f0f",
+    "videoLib": "6b1f88c30fb154155ec40f11"
+  },
+  "student": "6b1f88c30fb154155ec40f13",
+  "classmates": [
+    "6b1f88c30fb154155ec40f2e",
+    "6b1f88c40fb154155ec40f49",
+    "6b1f88c40fb154155ec40f64"
+  ],
+  "parent": "6b1f88c40fb154155ec40f83"
+}
